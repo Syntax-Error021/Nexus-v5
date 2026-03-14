@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#FF3E5E"/>
+  <text x="256" y="190" font-family="serif" font-size="112" font-weight="700" fill="white" text-anchor="middle" letter-spacing="-3">nexus</text>
+  <path d="M256 400 C256 400 138 330 138 258 C138 214 174 180 214 180 C236 180 254 192 256 198 C258 192 276 180 298 180 C338 180 374 214 374 258 C374 330 256 400 256 400Z" fill="white"/>
+</svg>
